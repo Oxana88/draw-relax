@@ -1,0 +1,9 @@
+{
+  "name": "draw-relax",
+  "private": true,
+  "scripts": {
+    "test": "node tests/check.cjs",
+    "browser": "playwright-core install --only-shell chromium"
+  },
+  "devDependencies": {"playwright-core":"1.66.1"}
+}

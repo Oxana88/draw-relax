@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Test results
+test-results/
+playwright-report/
+coverage/
+
+# Environment variables
+.env
+.env.local
+
+# Editor settings
+.vscode/
+.idea/

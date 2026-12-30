@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Draw &amp; relax</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main>
+<h1>Draw &amp; relax</h1>
+<div id="frame"><canvas aria-label="Drawing board"></canvas></div>
+<section>
+<p>Choose a color and glide across the board</p>
+<div id="palette">
+  <button aria-pressed="true" title="Eraser · Silence">dzen</button>
+  <button data-track="river" style="--ink:#1ec6d2" title="River">blue</button>
+  <button data-track="forest" style="--ink:#99d21e" title="Forest birds">lime</button>
+  <button data-track="ocean" style="--ink:#d21e75" title="Ocean &amp; seagulls">pink</button>
+  <button data-track="fire" style="--ink:#f07822" title="Fireplace">orange</button>
+  <button data-track="night" style="--ink:#781ed2" title="Night forest &amp; rain">violet</button>
+  <button class="extra light" data-track="snow" style="--ink:#FFF" title="Footsteps in snow">snow</button>
+  <button class="extra" data-track="wind" style="--ink:#55682F" title="Wind in leaves and grass">lives</button>
+  <button class="extra light" data-track="chimes" style="--ink:#FFFF00" title="Metal and bamboo wind chimes">sun</button>
+  <button class="extra" data-track="boat" style="--ink:#000" title="Rowing on a lake">dark</button>
+</div>
+<div id="volume">
+<button id="mute" aria-label="Mute">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M3 9H7L12 5V19L7 15H3Z"/>
+<path id="waves" d="M16 9Q19 12 16 15M19 6Q25 12 19 18"/>
+<path id="cross" d="M16 10L21 15M21 10L16 15"/>
+</svg>
+</button>
+<input aria-label="Volume" type="range" min="0" max="100" value="60">
+</div>
+<small role="status"></small>
+</section>
+</main>
+<audio loop preload="none"></audio>
+</body>
+</html>
