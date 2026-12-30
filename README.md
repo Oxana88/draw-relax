@@ -8,13 +8,12 @@ Pick a brush and draw a slow curve. A trail of glowing pixels follows your hand,
 
 ## Screenshots
 
-### Desktop · 1440 × 800
-
-[![A yellow sun above layered pixel waves, with a glowing trail and all ten brushes visible](docs/media/desktop.webp)](docs/media/desktop.webp)
-
 ### Mobile · 375 × 812
 
 <a href="docs/media/relax.png"><img src="docs/media/relax.webp" width="320" alt="Mobile layout"></a>
+### Desktop · 1440 × 800
+
+[![A yellow sun above layered pixel waves, with a glowing trail and all ten brushes visible](docs/media/desktop.webp)](docs/media/desktop.webp)
 
 ## Drawing and sound
 
